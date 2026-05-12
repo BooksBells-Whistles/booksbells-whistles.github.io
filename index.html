@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books Bells & Whistles | Virtual Assistant & Bookkeeping</title>
+    <style>
+        :root {
+            --turquoise: #40E0D0;
+            --coral: #FF7F50;
+            --navy: #000080;
+            --cream: #FFFDD0;
+            --dark-text: #2c3e50;
+            --light-bg: #f9f9f9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark-text);
+            margin: 0;
+            background-color: white;
+        }
+
+        /* Geometric Header Pattern */
+        .header-pattern {
+            height: 10px;
+            background: repeating-linear-gradient(45deg, var(--turquoise), var(--turquoise) 10px, var(--coral) 10px, var(--coral) 20px, var(--navy) 20px, var(--navy) 30px);
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: white;
+        }
+
+        .logo-placeholder {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background: #eee;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+        }
+
+        .logo {
+            width: 180px;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto 20px;
+            display: block;
+        }
+
+        h1 { font-family: 'Georgia', serif; color: var(--navy); margin-bottom: 5px; font-size: 2.5em; }
+        .tagline { color: var(--coral); font-weight: bold; letter-spacing: 2px; text-transform: uppercase; }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+
+        .mission-section {
+            text-align: center;
+            background: var(--light-bg);
+            padding: 50px;
+            border-left: 5px solid var(--turquoise);
+            margin-bottom: 60px;
+        }
+
+        /* Bundle Grid */
+        .bundle-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .bundle-card {
+            background: white;
+            border: 1px solid #eee;
+            padding: 30px;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bundle-card:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+
+        .bundle-card h3 { color: var(--navy); border-bottom: 2px solid var(--turquoise); padding-bottom: 10px; }
+        .price { font-weight: bold; color: var(--coral); font-size: 1.2em; margin-top: 15px; display: block; }
+
+        /* Icon Styles */
+        .icon { font-size: 2em; margin-bottom: 15px; display: block; }
+
+        /* Comparison Section */
+        .comparison {
+            margin-top: 80px;
+            overflow-x: auto;
+        }
+
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th { background: var(--turquoise); color: white; padding: 15px; text-align: left; }
+        td { padding: 15px; border-bottom: 1px solid #eee; }
+
+        .cta-section {
+            text-align: center;
+            padding: 80px 20px;
+            background: var(--navy);
+            color: white;
+            margin-top: 60px;
+        }
+
+        .btn {
+            background: var(--coral);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        footer { text-align: center; padding: 40px; font-size: 0.9em; color: #888; }
+
+        /* Testimonials Section */
+        .testimonials {
+            margin-top: 80px;
+            text-align: center;
+        }
+
+        .testimonials h2 {
+            color: var(--navy);
+            margin-bottom: 40px;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .testimonial-card {
+            background: white;
+            border: 1px solid #eee;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: var(--dark-text);
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .testimonial-text:before {
+            content: '"';
+            font-size: 3em;
+            color: var(--turquoise);
+            position: absolute;
+            top: -10px;
+            left: -20px;
+            font-family: Georgia, serif;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: var(--navy);
+        }
+
+        .testimonial-role {
+            color: var(--coral);
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header-pattern"></div>
+
+<header>
+    <img class="logo" src="bbw-logo.jpg" alt="Books Bells & Whistles logo">
+    <h1>Books Bells & Whistles</h1>
+    <div class="tagline">Precision. Detail. Balance.</div>
+    <p>Your Virtual Assistant & Bookkeeping Partner</p>
+</header>
+
+<div class="container">
+    <section class="mission-section">
+        <h2>Our Heritage & Mission</h2>
+        <p>Inspired by our Native American heritage, we view your business as a living ecosystem. Our goal is to bring harmony to your daily operations and clarity to your financial story.</p>
+        <p><strong>Success = (VA Tasks + Accurate Books) / Stress Reduction</strong></p>
+    </section>
+
+    <h2 style="text-align:center; color: var(--navy);">The Cycle of Growth</h2>
+    <div class="bundle-grid">
+        <div class="bundle-card">
+            <span class="icon">🌱</span>
+            <h3>The Seedling</h3>
+            <p>Foundational VA support to start your organization journey.</p>
+            <ul>
+                <li>Inbox Management</li>
+                <li>Calendar Scheduling</li>
+                <li>Data Entry</li>
+            </ul>
+            <span class="price">$30/hr</span>
+        </div>
+
+        <div class="bundle-card">
+            <span class="icon">🌲</span>
+            <h3>Strong Root</h3>
+            <p>Advanced administration to support a scaling business.</p>
+            <ul>
+                <li>CRM Management</li>
+                <li>Travel Coordination</li>
+                <li>Executive Support</li>
+            </ul>
+            <span class="price">From $750/mo</span>
+        </div>
+
+        <div class="bundle-card">
+            <span class="icon">🌧️</span>
+            <h3>Spring Rain</h3>
+            <p>Essential light bookkeeping to nourish financial clarity.</p>
+            <ul>
+                <li>Bank Reconciliation</li>
+                <li>Expense Categorization</li>
+                <li>Monthly P&L</li>
+            </ul>
+            <span class="price">Flat Monthly Fee</span>
+        </div>
+
+        <div class="bundle-card">
+            <span class="icon">🌾</span>
+            <h3>Harvest</h3>
+            <p>The ultimate combo of VA and Bookkeeping harmony.</p>
+            <ul>
+                <li>Full Advanced VA</li>
+                <li>Full Bookkeeping</li>
+                <li>Priority Access</li>
+            </ul>
+            <span class="price">From $1,100/mo</span>
+        </div>
+    </div>
+
+    <section class="comparison">
+        <h2>Compare Growth Paths</h2>
+        <table>
+            <tr>
+                <th>Feature</th>
+                <th>Seedling</th>
+                <th>Strong Root</th>
+                <th>Harvest</th>
+            </tr>
+            <tr>
+                <td>Admin Hours</td>
+                <td>Flex (10-20)</td>
+                <td>Flex (25-40)</td>
+                <td>Unlimited Priority</td>
+            </tr>
+            <tr>
+                <td>Bookkeeping</td>
+                <td>❌</td>
+                <td>❌</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>Pricing</td>
+                <td>$30/hr</td>
+                <td>Retainer</td>
+                <td>Combo Fee</td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="testimonials">
+        <h2>What Our Clients Say</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <p class="testimonial-text">The discovery call was incredibly insightful. Mary helped me understand exactly what I needed and created a customized plan that fit my budget perfectly.</p>
+                <p class="testimonial-author">Sarah Johnson</p>
+                <p class="testimonial-role">Small Business Owner</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">I was hesitant about virtual assistance, but the scheduling process was so smooth. Within days, I had a system that saved me 15 hours per week!</p>
+                <p class="testimonial-author">Michael Chen</p>
+                <p class="testimonial-role">Startup Founder</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">The initial consultation revealed inefficiencies I didn't even know existed. Now my business runs like a well-oiled machine.</p>
+                <p class="testimonial-author">Jennifer Martinez</p>
+                <p class="testimonial-role">Real Estate Agent</p>
+            </div>
+        </div>
+    </section>
+</div>
+
+<section class="cta-section">
+    <h2>Ready to Find Your Balance?</h2>
+    <p>Let's Start Planting. Schedule your discovery call today.</p>
+    <a href="mailto:booksbellsandwhistles@outlook.com" class="btn">Schedule Discovery Call</a>
+    <p style="margin-top: 20px; font-size: 0.9em;">Serving All 50 States | Rock Hill, SC Based</p>
+</section>
+
+<footer>
+    &copy; 2026 Books Bells & Whistles. All Rights Reserved.
+</footer>
+
+</body>
+</html>
